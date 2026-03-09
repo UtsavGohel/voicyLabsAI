@@ -42,7 +42,7 @@ model Voice {
   description String?
   category    VoiceCategory @default(GENERAL)
   language    String        @default("en-US")
-  varient     VoiceVariant
+  variant     VoiceVariant
   s3ObjectKey String?
 
   createdAt DateTime @default(now())
@@ -50,7 +50,7 @@ model Voice {
 
   generations Generation[]
 
-  @@index([varient])
+  @@index([variant])
   @@index([orgId])
 }
 
