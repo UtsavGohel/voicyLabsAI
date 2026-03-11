@@ -128,3 +128,9 @@
         cursor: pointer;
     }
 }
+
+/* Hide Clerk "Development mode" pill and "Secured by Clerk" badge */
+.cl-footer,
+.cl-internal-dt53uo {
+    display: none !important;
+}

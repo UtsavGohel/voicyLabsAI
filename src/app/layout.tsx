@@ -30,7 +30,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <ClerkProvider>
+    <ClerkProvider
+      appearance={{
+        elements: {
+          footer: "hidden",
+          badge: "hidden",
+        },
+      }}
+    >
       <html lang="en">
         <body className={`${inter.variable} ${geistMono.variable} antialiased`}>
           <TRPCReactProvider>
